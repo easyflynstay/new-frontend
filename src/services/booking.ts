@@ -220,3 +220,14 @@ export async function submitDestinationQuote(
   return data;
 }
 
+export async function submitFlightEnquiry(
+  form: FormData
+): Promise<{ ok: boolean; reference: string; message?: string }> {
+  const { data } = await api.post<{ ok: boolean; reference: string; message?: string }>(
+    "/booking/flight-enquiry",
+    form,
+    { headers: { "Content-Type": "multipart/form-data" } }
+  );
+  return data;
+}
+

@@ -8,13 +8,14 @@ import { motion } from "framer-motion";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { FlightsSearchStrip } from "@/components/flights/FlightsSearchStrip";
+import { FlightSearchEnquiryModal } from "@/components/flights/FlightSearchEnquiryModal";
+import type { FlightSearchDetails } from "@/lib/flightEnquiry";
 import { FlightCard, type FlightCardProps } from "@/components/flights/FlightCard";
 import {
   FlightFiltersPanel,
   type FlightFiltersValue,
   activeFilterCount,
 } from "@/components/flights/FlightFiltersPanel";
-import api from "@/lib/api";
 import {
   buildAirlineOptions,
   flightDisplayPrice,
@@ -53,8 +54,12 @@ function FlightsContent() {
   const passengers = searchParams.get("passengers") || "1";
   const cabin = searchParams.get("cabin") || "economy";
   const currency = searchParams.get("currency") || "INR";
+  const scope = searchParams.get("scope") || "";
 
-  const searchKey = `${origin}|${destination}|${departure}|${returnDate}|${cabin}|${passengers}|${currency}`;
+  const searchKey = `${origin}|${destination}|${departure}|${returnDate}|${cabin}|${passengers}|${currency}|${scope}`;
+
+  const [enquiryOpen, setEnquiryOpen] = useState(false);
+  const [enquirySearch, setEnquirySearch] = useState<FlightSearchDetails | null>(null);
 
   const [flights, setFlights] = useState<FlightCardProps[]>([]);
   const [loading, setLoading] = useState(true);
@@ -72,48 +77,45 @@ function FlightsContent() {
   };
 
   const fetchFlights = useCallback(async () => {
-    if (!origin || !destination || !departure) {
-      setError("Please provide origin, destination, and departure date.");
-      setLoading(false);
-      return;
-    }
-
-    setLoading(true);
+    // Amadeus search disabled — enquiries are handled via FlightSearchEnquiryModal.
+    setLoading(false);
     setError("");
-    try {
-      const params: Record<string, string> = {
-        origin,
-        destination,
-        departure,
-        passengers,
-        cabin,
-        max: "250",
-        currency,
-      };
-      if (returnDate) params["return"] = returnDate;
+    setFlights([]);
+  }, []);
 
-      const res = await api.get<FlightCardProps[]>("/flights/search", { params });
-      setFlights(res.data);
-    } catch (err: any) {
-      const detail = err?.response?.data?.detail;
-      let msg = "Unable to fetch flights. Please try again.";
-      if (typeof detail === "string") {
-        msg = detail;
-      } else if (Array.isArray(detail) && detail.length > 0) {
-        const first = detail[0];
-        if (first?.msg) {
-          msg = String(first.msg);
-        }
-      }
-      setError(msg);
-    } finally {
-      setLoading(false);
-    }
-  }, [origin, destination, departure, returnDate, passengers, cabin, currency]);
+  const buildSearchFromUrl = useCallback((): FlightSearchDetails | null => {
+    if (!origin || !destination || !departure) return null;
+    if (origin.length !== 3 || destination.length !== 3) return null;
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(departure)) return null;
+    return {
+      origin,
+      destination,
+      originDisplay: origin,
+      destinationDisplay: destination,
+      departure,
+      returnDate: returnDate || undefined,
+      passengers,
+      cabin,
+      tripType: returnDate ? "round" : "oneway",
+      scope: scope === "domestic" || scope === "international" ? scope : undefined,
+    };
+  }, [origin, destination, departure, returnDate, passengers, cabin, scope]);
+
+  const openEnquiry = useCallback((details: FlightSearchDetails) => {
+    setEnquirySearch(details);
+    setEnquiryOpen(true);
+  }, []);
 
   useEffect(() => {
     fetchFlights();
-  }, [fetchFlights]);
+    const details = buildSearchFromUrl();
+    if (details) {
+      setEnquirySearch(details);
+      setEnquiryOpen(true);
+    } else if (origin || destination || departure) {
+      setError("Please provide valid origin, destination, and departure date.");
+    }
+  }, [fetchFlights, buildSearchFromUrl, searchKey, origin, destination, departure]);
 
   useEffect(() => {
     if (prevSearchKey.current !== searchKey) {
@@ -203,11 +205,9 @@ function FlightsContent() {
           passengers={passengers}
           cabin={cabin}
           currency={currency}
-          resultBadge={
-            !loading && !error && flights.length > 0
-              ? { filteredCount: filteredFlights.length, totalCount: flights.length }
-              : null
-          }
+          scope={scope}
+          onEnquiryRequest={openEnquiry}
+          resultBadge={null}
         />
       </header>
 
@@ -293,26 +293,32 @@ function FlightsContent() {
                 </div>
               )}
 
-              {loading && (
+              {!loading && buildSearchFromUrl() && (
                 <div className="flex flex-col items-center justify-center rounded-sm border border-border bg-card py-20 shadow-sm">
-                  <div className="relative mb-6">
-                    <div className="h-14 w-14 border-4 border-muted border-t-accent animate-spin rounded-full" />
-                    <svg
-                      className="absolute inset-0 m-auto h-5 w-5 text-accent"
-                      fill="currentColor"
-                      viewBox="0 0 24 24"
-                    >
+                  <div className="mb-4 flex h-14 w-14 items-center justify-center border border-accent/30 bg-accent/10">
+                    <svg className="h-7 w-7 text-accent" fill="currentColor" viewBox="0 0 24 24">
                       <path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" />
                     </svg>
                   </div>
-                  <p className="font-heading text-lg font-semibold text-primary">Searching flights…</p>
-                  <p className="mt-1 text-sm text-muted-foreground">
-                    {origin} to {destination} · {cabin}
+                  <p className="font-heading text-lg font-semibold text-primary">Request your best fare</p>
+                  <p className="mt-1 max-w-md text-center text-sm text-muted-foreground">
+                    Live flight search is temporarily unavailable. Complete the enquiry form and our travel team will
+                    email you the best price for {origin} to {destination}.
                   </p>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      const details = buildSearchFromUrl();
+                      if (details) openEnquiry(details);
+                    }}
+                    className="mt-5 inline-flex border-2 border-accent bg-accent px-6 py-2 text-xs font-bold uppercase tracking-wide text-primary"
+                  >
+                    Open enquiry form
+                  </button>
                 </div>
               )}
 
-              {!loading && error && (
+              {!loading && !buildSearchFromUrl() && error && (
                 <div className="flex flex-col items-center justify-center rounded-sm border border-border bg-card py-20 shadow-sm">
                   <div className="mb-4 flex h-14 w-14 items-center justify-center border border-red-200 bg-red-50">
                     <svg className="h-7 w-7 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -437,6 +443,11 @@ function FlightsContent() {
           </div>
         </div>
       </main>
+      <FlightSearchEnquiryModal
+        open={enquiryOpen}
+        search={enquirySearch}
+        onClose={() => setEnquiryOpen(false)}
+      />
       <Footer />
     </div>
   );

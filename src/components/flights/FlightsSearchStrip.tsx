@@ -10,6 +10,7 @@ import {
   PremiumDateInput,
   ALL_CABIN_OPTIONS,
 } from "@/components/flights/flight-search-fields";
+import type { FlightSearchDetails } from "@/lib/flightEnquiry";
 
 const passengerOptions = [
   { value: "1", label: "1 Passenger", sub: "Solo traveler" },
@@ -28,7 +29,9 @@ export interface FlightsSearchStripProps {
   passengers: string;
   cabin: string;
   currency: string;
+  scope?: string;
   resultBadge?: { filteredCount: number; totalCount: number } | null;
+  onEnquiryRequest?: (details: FlightSearchDetails) => void;
 }
 
 const labelCls = "mb-1 block text-[10px] font-bold uppercase tracking-wide text-slate-500";
@@ -42,7 +45,9 @@ export function FlightsSearchStrip({
   passengers: urlPassengers,
   cabin: urlCabin,
   currency,
+  scope: urlScope,
   resultBadge,
+  onEnquiryRequest,
 }: FlightsSearchStripProps) {
   const router = useRouter();
   const [tripType, setTripType] = useState<"round" | "oneway">(() => (urlReturn ? "round" : "oneway"));
@@ -156,6 +161,22 @@ export function FlightsSearchStrip({
     });
     if (tripType === "round" && returnDate.trim()) params.set("return", returnDate.trim());
 
+    const details: FlightSearchDetails = {
+      origin,
+      destination,
+      originDisplay: originDisplay,
+      destinationDisplay: destDisplay,
+      departure: dep,
+      returnDate: tripType === "round" && returnDate.trim() ? returnDate.trim() : undefined,
+      passengers,
+      cabin: cabinValue,
+      tripType,
+      scope: urlScope === "domestic" || urlScope === "international" ? urlScope : undefined,
+    };
+
+    if (onEnquiryRequest) {
+      onEnquiryRequest(details);
+    }
     router.push(`/flights?${params.toString()}`);
   };
 
