@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { useRouter, useSearchParams } from "next/navigation";
+import { useSearchParams } from "next/navigation";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
@@ -11,9 +11,10 @@ import {
   PremiumDateInput,
   ALL_CABIN_OPTIONS,
 } from "@/components/flights/flight-search-fields";
+import { FlightSearchEnquiryModal } from "@/components/flights/FlightSearchEnquiryModal";
+import type { FlightSearchDetails } from "@/lib/flightEnquiry";
 
 export function HeroSearch() {
-  const router = useRouter();
   const searchParams = useSearchParams();
   const [tripType, setTripType] = useState<"round" | "oneway">(() =>
     searchParams.get("return") ? "round" : "oneway"
@@ -28,6 +29,8 @@ export function HeroSearch() {
   const [passengers, setPassengers] = useState(() => searchParams.get("passengers") ?? "1");
   const [cabin, setCabin] = useState(() => searchParams.get("cabin") ?? "economy");
   const [formError, setFormError] = useState<string | null>(null);
+  const [enquiryOpen, setEnquiryOpen] = useState(false);
+  const [enquirySearch, setEnquirySearch] = useState<FlightSearchDetails | null>(null);
 
   const cabinValue = ALL_CABIN_OPTIONS.some((o) => o.value === cabin) ? cabin : ALL_CABIN_OPTIONS[0]?.value ?? "economy";
 
@@ -68,17 +71,20 @@ export function HeroSearch() {
       return;
     }
 
-    const params = new URLSearchParams({
+    // Live /flights results are frozen — open enquiry on the homepage instead.
+    setEnquirySearch({
       origin,
       destination,
+      originDisplay: originDisplay,
+      destinationDisplay: destDisplay,
       departure: dep,
+      returnDate: tripType === "round" && returnDate.trim() ? returnDate.trim() : undefined,
       passengers,
       cabin: cabinValue,
+      tripType,
       scope: tripScope,
-      currency: "INR",
     });
-    if (tripType === "round" && returnDate.trim()) params.set("return", returnDate.trim());
-    router.push(`/flights?${params.toString()}`);
+    setEnquiryOpen(true);
   };
 
   const swapCities = () => {
@@ -108,6 +114,7 @@ export function HeroSearch() {
   ];
 
   return (
+    <>
     <motion.form
       onSubmit={handleSearch}
       initial={{ opacity: 0, y: 20 }}
@@ -351,5 +358,11 @@ export function HeroSearch() {
         </motion.div>
       </div>
     </motion.form>
+    <FlightSearchEnquiryModal
+      open={enquiryOpen}
+      search={enquirySearch}
+      onClose={() => setEnquiryOpen(false)}
+    />
+    </>
   );
 }

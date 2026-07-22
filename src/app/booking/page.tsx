@@ -1355,7 +1355,20 @@ export default function BookingPage() {
         </div>
       }
     >
-      <BookingContent />
+      <BookingFrozenRedirect />
     </Suspense>
+  );
+}
+
+/** Live checkout is frozen while Amadeus / flight results are unavailable. */
+function BookingFrozenRedirect() {
+  const router = useRouter();
+  useEffect(() => {
+    router.replace("/");
+  }, [router]);
+  return (
+    <div className="flex min-h-screen items-center justify-center bg-muted/30">
+      <div className="h-10 w-10 border-4 border-muted border-t-accent animate-spin rounded-full" />
+    </div>
   );
 }
