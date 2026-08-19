@@ -11,11 +11,6 @@ export const OFFICES: { label: string; address: string }[] = [
     address:
       "Ground Floor, Plot No: 128-P2, Near Ginger Hotel, EPIP Zone, Whitefield, Bengaluru, Karnataka 560066",
   },
-  // {
-  //   label: "Branch Office",
-  //   address:
-  //     "1st Floor, 75-110, 20th Cross, KR Layout, JP Nagar 6th Phase, Bangalore - 560078",
-  // },
   {
     label: "Branch Office",
     address:

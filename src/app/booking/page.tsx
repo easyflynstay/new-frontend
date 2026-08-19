@@ -36,6 +36,9 @@ import { getGiftCardTierFromAmount, giftCardVariantFromTier } from "@/lib/gift-c
 import { dateIsoToMmYy } from "@/lib/gift-card-format";
 import { GiftCardVisual, giftCardPropsBooking } from "@/components/gift-card";
 
+/** Checkout stays frozen; keep `BookingContent` referenced so the production lint/build passes. */
+const BOOKING_FROZEN = true;
+
 function computeAgeFromDob(dob: string): number | null {
   if (!dob || !/^\d{4}-\d{2}-\d{2}$/.test(dob)) return null;
   const [y, m, d] = dob.split("-").map((x) => parseInt(x, 10));
@@ -1355,7 +1358,7 @@ export default function BookingPage() {
         </div>
       }
     >
-      <BookingFrozenRedirect />
+      {BOOKING_FROZEN ? <BookingFrozenRedirect /> : <BookingContent />}
     </Suspense>
   );
 }
