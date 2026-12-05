@@ -8,7 +8,6 @@ import { Footer } from "@/components/layout/Footer";
 import { SectionReveal } from "@/components/ui/section-reveal";
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
-import { DISPLAY_PHONE, INVESTOR_EMAIL, OFFICES, TEL_HREF } from "@/lib/contact-info";
 import { InvestorContactModal } from "@/components/investor/InvestorContactModal";
 
 const investmentBenefits = [
@@ -30,7 +29,7 @@ const investmentBenefits = [
   },
   {
     title: "India + global footprint",
-    text: "Bengaluru-based operations with three local offices and clientele spanning India and international markets.",
+    text: "Operations serving clientele across India and international markets.",
   },
   {
     title: "Governance-ready narrative",
@@ -97,10 +96,9 @@ export default function InvestorRelationsPage() {
                 Snapshot of scale and service coverage. Further detail available under confidentiality for qualified
                 conversations.
               </p>
-              <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                 {[
                   { value: "2025", label: "Year founded" },
-                  { value: "3", label: "Bengaluru offices" },
                   { value: "500+", label: "Destinations in network" },
                   { value: "24/7", label: "Concierge coverage" },
                 ].map((s) => (
@@ -120,37 +118,8 @@ export default function InvestorRelationsPage() {
               <div>
                 <h2 className="font-heading text-2xl font-semibold text-foreground md:text-3xl">Contact</h2>
                 <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
-                  Investor, partnership, and media inquiries: email us or use Contact Now to send a structured message
-                  to our investor mailbox.
+                  Investor, partnership, and media inquiries: use Contact Now to send a message to our team.
                 </p>
-                <ul className="mt-6 space-y-3 text-sm">
-                  <li>
-                    <span className="text-muted-foreground">Email: </span>
-                    <a
-                      href={`mailto:${INVESTOR_EMAIL}?subject=Investor%20inquiry`}
-                      className="font-medium text-accent underline-offset-4 hover:underline"
-                    >
-                      {INVESTOR_EMAIL}
-                    </a>
-                  </li>
-                  <li>
-                    <span className="text-muted-foreground">Phone: </span>
-                    <a href={TEL_HREF} className="font-medium text-accent underline-offset-4 hover:underline">
-                      {DISPLAY_PHONE}
-                    </a>
-                  </li>
-                </ul>
-                <div className="mt-8">
-                  <h3 className="font-heading text-sm font-semibold uppercase tracking-wide text-foreground">Offices</h3>
-                  <ul className="mt-4 list-none space-y-4 pl-0 text-sm text-muted-foreground leading-relaxed">
-                    {OFFICES.map((o, i) => (
-                      <li key={`${o.address}-${i}`}>
-                        <span className="font-medium text-foreground">{o.label}: </span>
-                        {o.address}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
                 <button
                   type="button"
                   className={cn(buttonVariants({ variant: "accent" }), "mt-8")}

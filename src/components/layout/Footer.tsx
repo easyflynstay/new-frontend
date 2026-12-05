@@ -1,6 +1,5 @@
 import Link from "next/link";
 import Image from "next/image";
-import { DISPLAY_PHONE, OFFICES, SUPPORT_EMAIL, TEL_HREF } from "@/lib/contact-info";
 
 const footerLinks = [
   { label: "Track Booking", href: "/track-booking" },
@@ -32,20 +31,10 @@ export function Footer() {
           </div>
           <div>
             <h4 className="font-heading text-sm font-semibold uppercase">Contact</h4>
-            <p className="mt-2 text-sm text-white/80">
-              <a href={TEL_HREF} className="hover:text-accent transition-colors">
-                {DISPLAY_PHONE}
-              </a>
-            </p>
-            <p className="mt-2 text-sm text-white/80">{SUPPORT_EMAIL}</p>
-            <div className="mt-2 space-y-2 text-sm text-white/80">
-              {OFFICES.slice(0, 1).map((o) => (
-                <p key={o.address}>
-                  <span className="text-white">{o.label}: </span>
-                  {o.address}
-                </p>
-              ))}
-            </div>
+            <p className="mt-2 text-sm text-white/80">Send us a message and our team will get back to you.</p>
+            <Link href="/contact" className="mt-2 inline-block text-sm text-white/80 hover:text-accent transition-colors">
+              Contact form
+            </Link>
           </div>
           <div>
             <h4 className="font-heading text-sm font-semibold uppercase">24/7 Concierge</h4>

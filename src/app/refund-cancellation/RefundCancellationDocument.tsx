@@ -18,20 +18,9 @@ export function RefundCancellationDocument() {
         <p className="mt-3 text-sm text-muted-foreground">
           Effective Date: March 2026&nbsp;&nbsp;|&nbsp;&nbsp;Last Updated: March 2026
         </p>
-        <p className={`${p} mt-2 text-sm`}>
-          Ground Floor, Plot No: 128-P2, Near Ginger Hotel, EPIP Zone, Whitefield, Bengaluru, Karnataka 560066
-        </p>
         <p className="mt-2 text-sm text-foreground/80">
           <a href="https://www.easyflynstay.com" className={link} target="_blank" rel="noopener noreferrer">
             www.easyflynstay.com
-          </a>
-          &nbsp;&nbsp;|&nbsp;&nbsp;
-          <a href="mailto:support@easyflynstay.com" className={link}>
-            support@easyflynstay.com
-          </a>
-          &nbsp;&nbsp;|&nbsp;&nbsp;
-          <a href="tel:+917090005700" className={link}>
-            +91 70 9000 5700
           </a>
         </p>
       </header>
@@ -172,21 +161,9 @@ export function RefundCancellationDocument() {
             &ldquo;Cancel Booking&rdquo; or &ldquo;Request Cancellation&rdquo; button to initiate the process online.
           </li>
           <li>
-            Email Request: Send a cancellation request email to{" "}
-            <a href="mailto:support@easyflynstay.com" className={link}>
-              support@easyflynstay.com
-            </a>{" "}
-            from your registered email address. The email must include your full name, booking reference number
-            (PNR/booking ID), the names of all passengers to be cancelled, the specific flight(s) to be cancelled, and
-            the reason for cancellation.
-          </li>
-          <li>
-            Customer Support Phone / WhatsApp: Contact our 24/7 concierge team at{" "}
-            <a href="tel:+917090005700" className={link}>
-              +91 70 9000 5700
-            </a>
-            . Please note that while a phone or WhatsApp inquiry may initiate the cancellation process, a formal written
-            confirmation (email or online request) may be required for the request to be fully processed.
+            Contact form: Send a cancellation request through the contact form on our website from your registered
+            account. Include your full name, booking reference number (PNR/booking ID), the names of all passengers to
+            be cancelled, the specific flight(s) to be cancelled, and the reason for cancellation.
           </li>
         </ul>
         <p className={p}>
@@ -276,11 +253,7 @@ export function RefundCancellationDocument() {
           <li>Contact the operating airline&apos;s customer care or airport counter directly to request cancellation of the ticket.</li>
           <li>Obtain a written confirmation or reference number from the airline confirming the cancellation.</li>
           <li>
-            Submit a refund request to EasyFlyNStay at{" "}
-            <a href="mailto:support@easyflynstay.com" className={link}>
-              support@easyflynstay.com
-            </a>{" "}
-            or through the &ldquo;My Bookings&rdquo; portal, attaching the airline&apos;s cancellation confirmation.
+            Submit a refund request to EasyFlyNStay through the contact form on our website or through the &ldquo;My Bookings&rdquo; portal, and include the airline&apos;s cancellation confirmation.
           </li>
         </ol>
         <p className={p}>
@@ -314,15 +287,7 @@ export function RefundCancellationDocument() {
         <p className={p}>
           <strong className="font-semibold text-foreground">Important:</strong> EasyFlyNStay does not receive automatic
           notifications from airlines when a flight is cancelled. If your flight has been cancelled by the airline and you
-          have not heard from EasyFlyNStay within a reasonable time, please contact our customer support team at{" "}
-          <a href="tel:+917090005700" className={link}>
-            +91 70 9000 5700
-          </a>{" "}
-          or{" "}
-          <a href="mailto:support@easyflynstay.com" className={link}>
-            support@easyflynstay.com
-          </a>{" "}
-          immediately. Please also inform EasyFlyNStay if you have directly contacted the airline for a refund, so that
+          have not heard from EasyFlyNStay within a reasonable time, please contact our customer support team through the contact form on our website immediately. Please also inform EasyFlyNStay if you have directly contacted the airline for a refund, so that
           we can track the refund on our end and credit it to your account once received.
         </p>
       </section>
@@ -354,8 +319,7 @@ export function RefundCancellationDocument() {
         <p className={p}>Amendment requests must be submitted through the following channels:</p>
         <ul className={ul}>
           <li>Online: Log in to your account at www.easyflynstay.com, go to &ldquo;My Bookings&rdquo; or &ldquo;My Trips&rdquo;, select the relevant booking, and choose the &ldquo;Modify Booking&rdquo; or &ldquo;Change Date&rdquo; option if available.</li>
-          <li>Email: Send a detailed amendment request to <a href="mailto:support@easyflynstay.com" className={link}>support@easyflynstay.com</a> with your booking reference number, passenger names, current travel dates, and the desired new travel dates or changes.</li>
-          <li>Customer Support: Contact our concierge team at <a href="tel:+917090005700" className={link}>+91 70 9000 5700</a> (24/7) for assistance with complex amendments, especially for multi-sector international itineraries.</li>
+          <li>Contact form: Send a detailed amendment request through the contact form on our website with your booking reference number, passenger names, current travel dates, and the desired new travel dates or changes. Use this for complex amendments, especially multi-sector international itineraries.</li>
         </ul>
         <p className={p}>
           Amendment requests are processed subject to seat availability on the preferred new travel date and the applicable
@@ -455,7 +419,7 @@ export function RefundCancellationDocument() {
         <h3 className={h3}>6.1 Conditions for Refund Eligibility</h3>
         <p className={p}>A refund will be initiated and processed by EasyFlyNStay only when all of the following conditions are satisfied:</p>
         <ol className={ol}>
-          <li>A valid cancellation request has been formally submitted through EasyFlyNStay&apos;s official channels (online portal, email to support@easyflynstay.com, or customer support).</li>
+          <li>A valid cancellation request has been formally submitted through EasyFlyNStay&apos;s official channels (online portal or the contact form on our website).</li>
           <li>The applicable fare rules of the booked ticket permit a refund (partial or full) for the cancellation in question.</li>
           <li>The airline or service provider has processed the cancellation on their end and confirmed the refundable amount to EasyFlyNStay.</li>
           <li>The refund request has been submitted within the applicable time window (for no-show and unutilized bookings, within 90 days from the date of travel).</li>
@@ -489,11 +453,7 @@ export function RefundCancellationDocument() {
         <p className={p}>
           EasyFlyNStay is not responsible for delays in the credit of refunds caused by airline processing backlogs,
           bank-side delays, payment gateway processing queues, or bank holidays. If a refund has not been received within
-          the timelines stated above, users are requested to contact EasyFlyNStay at{" "}
-          <a href="mailto:support@easyflynstay.com" className={link}>
-            support@easyflynstay.com
-          </a>{" "}
-          with their booking reference, PNR number, and bank transaction details, and we will investigate and follow up
+          the timelines stated above, users are requested to contact EasyFlyNStay through the contact form on our website with their booking reference, PNR number, and bank transaction details, and we will investigate and follow up
           with the relevant airline or payment gateway on a priority basis.
         </p>
         <h3 className={h3}>6.3 Mode of Refund</h3>
@@ -609,15 +569,7 @@ export function RefundCancellationDocument() {
         <p className={p}>
           If you have made a payment and have not received a booking confirmation email within 30 minutes, please do NOT
           retry the transaction immediately. Instead, check your bank statement to confirm whether the payment was debited,
-          and then contact EasyFlyNStay customer support at{" "}
-          <a href="tel:+917090005700" className={link}>
-            +91 70 9000 5700
-          </a>{" "}
-          or{" "}
-          <a href="mailto:support@easyflynstay.com" className={link}>
-            support@easyflynstay.com
-          </a>{" "}
-          with your transaction details for investigation. Retrying the transaction immediately risks creating a duplicate
+          and then contact EasyFlyNStay customer support through the contact form on our website with your transaction details for investigation. Retrying the transaction immediately risks creating a duplicate
           payment.
         </p>
         <h3 className={h3}>8.2 Duplicate Payments</h3>
@@ -653,15 +605,7 @@ export function RefundCancellationDocument() {
         </p>
         <h3 className={h3}>9.2 EasyFlyNStay&apos;s Approach to Chargebacks</h3>
         <p className={p}>
-          EasyFlyNStay strongly encourages users to contact our customer support team at{" "}
-          <a href="mailto:support@easyflynstay.com" className={link}>
-            support@easyflynstay.com
-          </a>{" "}
-          or{" "}
-          <a href="tel:+917090005700" className={link}>
-            +91 70 9000 5700
-          </a>{" "}
-          before initiating a chargeback or payment dispute with their bank. The vast majority of genuine payment and
+          EasyFlyNStay strongly encourages users to contact our customer support team through the contact form on our website before initiating a chargeback or payment dispute with their bank. The vast majority of genuine payment and
           refund concerns can be resolved quickly and satisfactorily through direct communication with our support team.
         </p>
         <p className={p}>
@@ -749,8 +693,7 @@ export function RefundCancellationDocument() {
         <p className={p}>Initiate your cancellation request through one of the official channels:</p>
         <ul className={ul}>
           <li>Online via the &ldquo;My Bookings&rdquo; section (recommended for fastest processing).</li>
-          <li>Email to support@easyflynstay.com with full booking details.</li>
-          <li>Phone / WhatsApp via +91 70 9000 5700 (24/7 concierge support).</li>
+          <li>Through the contact form on our website, with full booking details.</li>
         </ul>
         <p className={`${p} font-semibold text-foreground`}>Step 3: Review the Refund Amount</p>
         <p className={p}>
@@ -771,15 +714,7 @@ export function RefundCancellationDocument() {
         </p>
         <p className={`${p} font-semibold text-foreground`}>Step 6: Contact Support for Delays</p>
         <p className={p}>
-          If the refund has not been credited within the timelines stated in this Policy, contact EasyFlyNStay at{" "}
-          <a href="mailto:support@easyflynstay.com" className={link}>
-            support@easyflynstay.com
-          </a>{" "}
-          or{" "}
-          <a href="tel:+917090005700" className={link}>
-            +91 70 9000 5700
-          </a>
-          , providing your booking reference number and bank transaction details. We will investigate the delay and
+          If the refund has not been credited within the timelines stated in this Policy, contact EasyFlyNStay through the contact form on our website, providing your booking reference number and bank transaction details. We will investigate the delay and
           provide an update within 48 hours.
         </p>
         <p className={`${p} font-semibold text-foreground`}>What to Include in Your Cancellation / Refund Request:</p>
@@ -820,7 +755,7 @@ export function RefundCancellationDocument() {
         <p className={p}>
           EasyFlyNStay is committed to providing transparent, responsive, and helpful support for all cancellation and
           refund-related matters. Our dedicated support team is available 24 hours a day, 7 days a week, 365 days a year
-          to assist you. Please use the following contact details for all cancellation, amendment, and refund queries:
+          to assist you. Please use the contact form on our website for all cancellation, amendment, and refund queries:
         </p>
         <div className="mt-4 border border-border bg-muted/30 px-5 py-4 text-[15px] leading-relaxed text-foreground/90">
           <p className="font-semibold text-foreground">EasyFlyNStay Customer Support &amp; Concierge Team</p>
@@ -838,24 +773,7 @@ export function RefundCancellationDocument() {
               </Link>{" "}
               (via My Bookings)
             </li>
-            <li>
-              Email:{" "}
-              <a href="mailto:support@easyflynstay.com" className={link}>
-                support@easyflynstay.com
-              </a>{" "}
-              (Subject: &ldquo;Cancellation Request&rdquo; or &ldquo;Refund Query&rdquo;)
-            </li>
-            <li>
-              Phone / WhatsApp:{" "}
-              <a href="tel:+917090005700" className={link}>
-                +91 70 9000 5700
-              </a>{" "}
-              (24/7 — Available round the clock, including weekends and public holidays)
-            </li>
-            <li>
-              Address: Ground Floor, Plot No: 128-P2, Near Ginger Hotel, EPIP Zone, Whitefield, Bengaluru, Karnataka
-              560066, India
-            </li>
+            <li>Contact: through the contact form on our website (Subject: &ldquo;Cancellation Request&rdquo; or &ldquo;Refund Query&rdquo;)</li>
           </ul>
         </div>
         <p className={p}>
@@ -872,7 +790,7 @@ export function RefundCancellationDocument() {
             www.easyflynstay.com/refund-cancellation
           </Link>
         </p>
-        <p className="mt-2">© 2026 EasyFlyNStay. All Rights Reserved. | Bengaluru, Karnataka, India</p>
+        <p className="mt-2">© 2026 EasyFlyNStay. All Rights Reserved.</p>
       </footer>
     </article>
   );

@@ -16,20 +16,9 @@ export function PrivacyDocument() {
         <p className="mt-3 text-sm text-muted-foreground">
           Effective Date: March 2026&nbsp;&nbsp;|&nbsp;&nbsp;Last Updated: March 2026
         </p>
-        <p className={`${p} mt-2 text-sm`}>
-          Ground Floor, Plot No: 128-P2, Near Ginger Hotel, EPIP Zone, Whitefield, Bengaluru, Karnataka 560066, India
-        </p>
         <p className="mt-2 text-sm text-foreground/80">
           <a href="https://www.easyflynstay.com" className={link} target="_blank" rel="noopener noreferrer">
             www.easyflynstay.com
-          </a>
-          &nbsp;&nbsp;|&nbsp;&nbsp;
-          <a href="mailto:support@easyflynstay.com" className={link}>
-            support@easyflynstay.com
-          </a>
-          &nbsp;&nbsp;|&nbsp;&nbsp;
-          <a href="tel:+917090005700" className={link}>
-            +91 70 9000 5700
           </a>
         </p>
       </header>
@@ -356,11 +345,7 @@ export function PrivacyDocument() {
         <p className={p}>
           You have the right to opt out of receiving marketing communications at any time by clicking the
           &ldquo;Unsubscribe&rdquo; link in any marketing email, by adjusting your notification preferences in your account
-          settings, or by contacting{" "}
-          <a href="mailto:support@easyflynstay.com" className={link}>
-            support@easyflynstay.com
-          </a>
-          . Opting out of marketing communications will not affect your receipt of transactional or booking-related
+          settings, or through the contact form on our website. Opting out of marketing communications will not affect your receipt of transactional or booking-related
           messages, which are essential to the service.
         </p>
         <h3 className={h3}>4.5 Fraud Detection and Prevention</h3>
@@ -624,16 +609,7 @@ export function PrivacyDocument() {
           protection laws and will take all reasonable steps to mitigate the impact of the breach.
         </p>
         <p className={p}>
-          If you become aware of or suspect any unauthorized access to your account or any breach of your personal data,
-          please contact us immediately at{" "}
-          <a href="mailto:support@easyflynstay.com" className={link}>
-            support@easyflynstay.com
-          </a>{" "}
-          or call{" "}
-          <a href="tel:+917090005700" className={link}>
-            +91 70 9000 5700
-          </a>
-          .
+          If you become aware of or suspect any unauthorized access to your account or any breach of your personal data, please contact us immediately through the contact form on our website.
         </p>
       </section>
 
@@ -650,22 +626,14 @@ export function PrivacyDocument() {
           You have the right to obtain confirmation from EasyFlyNStay as to whether your personal data is being processed,
           and if so, to access a copy of the personal data we hold about you, along with information about the purposes
           of processing, the categories of data processed, the recipients with whom it has been shared, and the
-          applicable retention period. You may submit a data access request by emailing{" "}
-          <a href="mailto:support@easyflynstay.com" className={link}>
-            support@easyflynstay.com
-          </a>{" "}
-          with the subject line &ldquo;Data Access Request&rdquo; from your registered email address.
+          applicable retention period. You may submit a data access request through the contact form on our website, with the subject line &ldquo;Data Access Request&rdquo; from your registered email address.
         </p>
         <h3 className={h3}>9.2 Right to Correction and Completion</h3>
         <p className={p}>
           You have the right to request the correction of inaccurate, incomplete, or outdated personal data we hold about
           you. For account-related data (name, contact details, preferences), you may update this information directly
           through your account settings on the Platform. For data that cannot be self-updated (such as booking records or
-          transaction histories), please submit a correction request to{" "}
-          <a href="mailto:support@easyflynstay.com" className={link}>
-            support@easyflynstay.com
-          </a>
-          .
+          transaction histories), please submit a correction request through the contact form on our website.
         </p>
         <h3 className={h3}>9.3 Right to Erasure (Right to be Forgotten)</h3>
         <p className={p}>You have the right to request the deletion of your personal data where:</p>
@@ -687,11 +655,7 @@ export function PrivacyDocument() {
           consent at any time. Withdrawal of consent does not affect the lawfulness of processing that occurred before the
           withdrawal. Please note that withdrawing consent for data that is essential for service delivery (such as
           booking data) may result in EasyFlyNStay&apos;s inability to provide those services to you. To withdraw
-          consent for optional processing activities (such as marketing communications or analytics), please contact{" "}
-          <a href="mailto:support@easyflynstay.com" className={link}>
-            support@easyflynstay.com
-          </a>{" "}
-          or use the unsubscribe mechanism in our marketing emails.
+          consent for optional processing activities (such as marketing communications or analytics), please contact us through the contact form on our website or use the unsubscribe mechanism in our marketing emails.
         </p>
         <h3 className={h3}>9.5 Right to Grievance Redressal</h3>
         <p className={p}>
@@ -704,20 +668,12 @@ export function PrivacyDocument() {
         <h3 className={h3}>9.6 Right to Nominate</h3>
         <p className={p}>
           In the event of your death or incapacity, you may nominate a person who shall exercise your data protection
-          rights on your behalf. This nomination may be submitted to EasyFlyNStay in writing to{" "}
-          <a href="mailto:support@easyflynstay.com" className={link}>
-            support@easyflynstay.com
-          </a>
-          .
+          rights on your behalf. This nomination may be submitted to EasyFlyNStay in writing through the contact form on our website.
         </p>
         <h3 className={h3}>9.7 How to Exercise Your Rights</h3>
         <p className={p}>
           To exercise any of the rights listed above, please submit a written request to EasyFlyNStay&apos;s customer
-          support team at{" "}
-          <a href="mailto:support@easyflynstay.com" className={link}>
-            support@easyflynstay.com
-          </a>{" "}
-          with the subject line indicating the specific right you wish to exercise (e.g., &ldquo;Data Access Request&rdquo;
+          support team through the contact form on our website, with the subject line indicating the specific right you wish to exercise (e.g., &ldquo;Data Access Request&rdquo;
           or &ldquo;Data Deletion Request&rdquo;). Please include your full name, registered email address, and a brief
           description of your request. EasyFlyNStay will:
         </p>
@@ -744,15 +700,7 @@ export function PrivacyDocument() {
         </p>
         <p className={p}>
           If you are a parent or guardian and believe that your minor child has provided personal data to EasyFlyNStay
-          without your consent, please contact us immediately at{" "}
-          <a href="mailto:support@easyflynstay.com" className={link}>
-            support@easyflynstay.com
-          </a>{" "}
-          or call{" "}
-          <a href="tel:+917090005700" className={link}>
-            +91 70 9000 5700
-          </a>
-          . We will investigate and take appropriate action, including data deletion, within 30 days of receiving your
+          without your consent, please contact us immediately through the contact form on our website. We will investigate and take appropriate action, including data deletion, within 30 days of receiving your
           request.
         </p>
         <p className={p}>
@@ -827,24 +775,7 @@ export function PrivacyDocument() {
           <ul className="mt-3 list-none space-y-2 pl-0">
             <li>Designation: Grievance Officer / Data Protection Officer</li>
             <li>Organization: EasyFlyNStay</li>
-            <li>
-              Email:{" "}
-              <a href="mailto:support@easyflynstay.com" className={link}>
-                support@easyflynstay.com
-              </a>{" "}
-              (Subject: &ldquo;Privacy Grievance&rdquo; or &ldquo;Data Protection Query&rdquo;)
-            </li>
-            <li>
-              Phone:{" "}
-              <a href="tel:+917090005700" className={link}>
-                +91 70 9000 5700
-              </a>{" "}
-              (24/7 Concierge Support)
-            </li>
-            <li>
-              Postal Address: Ground Floor, Plot No: 128-P2, Near Ginger Hotel, EPIP Zone, Whitefield, Bengaluru,
-              Karnataka 560066, India
-            </li>
+            <li>Contact: through the contact form on our website (Subject: &ldquo;Privacy Grievance&rdquo; or &ldquo;Data Protection Query&rdquo;)</li>
           </ul>
         </div>
         <p className={p}>EasyFlyNStay&apos;s Grievance Officer will:</p>
@@ -909,31 +840,11 @@ export function PrivacyDocument() {
                 www.easyflynstay.com
               </a>
             </li>
-            <li>
-              Email:{" "}
-              <a href="mailto:support@easyflynstay.com" className={link}>
-                support@easyflynstay.com
-              </a>
-            </li>
-            <li>
-              Phone / WhatsApp:{" "}
-              <a href="tel:+917090005700" className={link}>
-                +91 70 9000 5700
-              </a>{" "}
-              (24/7 Concierge — Available round the clock)
-            </li>
-            <li>
-              Postal Address: Ground Floor, Plot No: 128-P2, Near Ginger Hotel, EPIP Zone, Whitefield, Bengaluru,
-              Karnataka 560066, India
-            </li>
+            <li>Contact: through the contact form on our website</li>
           </ul>
         </div>
         <p className={p}>
-          For data access requests, data deletion requests, or consent withdrawal requests, please email us at{" "}
-          <a href="mailto:support@easyflynstay.com" className={link}>
-            support@easyflynstay.com
-          </a>{" "}
-          with the appropriate subject line (e.g., &ldquo;Data Access Request&rdquo;, &ldquo;Data Deletion Request&rdquo;,
+          For data access requests, data deletion requests, or consent withdrawal requests, please contact us through the contact form on our website with the appropriate subject line (e.g., &ldquo;Data Access Request&rdquo;, &ldquo;Data Deletion Request&rdquo;,
           or &ldquo;Consent Withdrawal&rdquo;) from your registered email address, along with your full name and booking
           reference number where applicable.
         </p>
@@ -946,7 +857,7 @@ export function PrivacyDocument() {
             www.easyflynstay.com/privacy
           </Link>
         </p>
-        <p className="mt-2">© 2026 EasyFlyNStay. All Rights Reserved. | Bengaluru, Karnataka, India</p>
+        <p className="mt-2">© 2026 EasyFlyNStay. All Rights Reserved.</p>
       </footer>
     </article>
   );

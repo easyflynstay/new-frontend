@@ -9,7 +9,6 @@ import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { useAuth } from "@/contexts/AuthContext";
 import { useFlipOverlay } from "@/hooks/useFlipOverlay";
-import { DISPLAY_PHONE, TEL_HREF } from "@/lib/contact-info";
 
 const navLinks = [
   { href: "/", label: "HOME" },
@@ -40,9 +39,6 @@ export function Navbar() {
             <div className="flex items-center gap-4 text-sm text-charcoal">
               <span className="hidden sm:inline font-medium">PREMIUM TRAVEL EXPERIENCE</span>
               <span className="hidden sm:inline font-medium">24/7 CONCIERGE</span>
-              <a href={TEL_HREF} className="font-semibold text-accent hover:underline">
-                {DISPLAY_PHONE}
-              </a>
             </div>
           </div>
         </div>

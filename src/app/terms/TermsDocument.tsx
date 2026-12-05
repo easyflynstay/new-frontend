@@ -18,20 +18,9 @@ export function TermsDocument() {
         <p className="mt-3 text-sm text-muted-foreground">
           Effective Date: March 2026&nbsp;&nbsp;|&nbsp;&nbsp;Last Updated: March 2026
         </p>
-        <p className={`${p} mt-2 text-sm`}>
-          Ground Floor, Plot No: 128-P2, Near Ginger Hotel, EPIP Zone, Whitefield, Bengaluru, Karnataka 560066
-        </p>
         <p className="mt-2 text-sm text-foreground/80">
           <a href="https://www.easyflynstay.com" className={link} target="_blank" rel="noopener noreferrer">
             www.easyflynstay.com
-          </a>
-          &nbsp;&nbsp;|&nbsp;&nbsp;
-          <a href="mailto:support@easyflynstay.com" className={link}>
-            support@easyflynstay.com
-          </a>
-          &nbsp;&nbsp;|&nbsp;&nbsp;
-          <a href="tel:+917090005700" className={link}>
-            +91 70 9000 5700
           </a>
         </p>
       </header>
@@ -44,8 +33,7 @@ export function TermsDocument() {
         These Terms and Conditions (&ldquo;Terms&rdquo;, &ldquo;Agreement&rdquo;, &ldquo;User Agreement&rdquo;)
         constitute a comprehensive, legally binding contract between you, the user (&ldquo;User&rdquo;, &ldquo;You&rdquo;,
         &ldquo;Your&rdquo;) and EasyFlyNStay, a premium travel services platform registered and operating under the
-        laws of the Republic of India, with its principal place of business at Ground Floor, Plot No: 128-P2, Near
-        Ginger Hotel, EPIP Zone, Whitefield, Bengaluru, Karnataka 560066 (hereinafter referred to as
+        laws of the Republic of India (hereinafter referred to as
         &ldquo;EasyFlyNStay&rdquo;, &ldquo;We&rdquo;, &ldquo;Us&rdquo;, &ldquo;Our&rdquo;, &ldquo;Platform
         Operator&rdquo;, or &ldquo;Company&rdquo;).
       </p>
@@ -202,15 +190,7 @@ export function TermsDocument() {
           <li>Never share your login credentials, password, or account access with any third party under any circumstances.</li>
           <li>Log out of your account after each session, particularly when accessing the Platform from shared or public devices.</li>
           <li>
-            Notify EasyFlyNStay immediately at{" "}
-            <a href="mailto:support@easyflynstay.com" className={link}>
-              support@easyflynstay.com
-            </a>{" "}
-            or{" "}
-            <a href="tel:+917090005700" className={link}>
-              +91 70 9000 5700
-            </a>{" "}
-            if you suspect any unauthorized access to your account, compromise of your credentials, or any other security breach.
+            Notify EasyFlyNStay immediately through the contact form on our website if you suspect any unauthorized access to your account, compromise of your credentials, or any other security breach.
           </li>
           <li>Not allow any other person to use your account to make bookings, purchases, or interact with the Platform.</li>
         </ul>
@@ -357,15 +337,7 @@ export function TermsDocument() {
           IMPORTANT SECURITY NOTICE: EasyFlyNStay representatives will NEVER ask for your credit or debit card number,
           CVV, expiry date, OTP, internet banking password, or any other sensitive financial or personal security
           information via phone, email, SMS, WhatsApp, or any other communication channel. Never share such information
-          with anyone claiming to be from EasyFlyNStay. Report any suspicious communication to{" "}
-          <a href="mailto:support@easyflynstay.com" className={link}>
-            support@easyflynstay.com
-          </a>{" "}
-          or call{" "}
-          <a href="tel:+917090005700" className={link}>
-            +91 70 9000 5700
-          </a>{" "}
-          immediately.
+          with anyone claiming to be from EasyFlyNStay. Report any suspicious communication through the contact form on our website immediately.
         </p>
         <h3 className={h3}>6.5 Payment Failures and Disputed Transactions</h3>
         <p className={p}>
@@ -511,15 +483,7 @@ export function TermsDocument() {
         <h3 className={h3}>9.1 Flight Booking Cancellations</h3>
         <p className={p}>
           Cancellations of flight bookings may be initiated by the user through the &ldquo;My Bookings&rdquo; section on
-          the Platform, via email to{" "}
-          <a href="mailto:support@easyflynstay.com" className={link}>
-            support@easyflynstay.com
-          </a>
-          , or by contacting our customer support team at{" "}
-          <a href="tel:+917090005700" className={link}>
-            +91 70 9000 5700
-          </a>
-          . The following conditions govern all cancellations:
+          the Platform or through the contact form on our website. The following conditions govern all cancellations:
         </p>
         <ul className={ul}>
           <li>Each airline has its own cancellation fee structure based on the fare type, booking class, route, and time of cancellation relative to the scheduled departure. These fees are set by the airline and may change without prior notice.</li>
@@ -591,11 +555,7 @@ export function TermsDocument() {
           <li>Cancellation within 14 days or less of the date of departure: 100% of the total tour cost will be forfeited. No refund will be processed.</li>
         </ul>
         <p className={p}>
-          Holiday package cancellation requests must be submitted in writing to{" "}
-          <a href="mailto:support@easyflynstay.com" className={link}>
-            support@easyflynstay.com
-          </a>{" "}
-          with the booking reference number. Verbal cancellation requests over the phone will not be processed.
+          Holiday package cancellation requests must be submitted in writing through the contact form on our website, with the booking reference number. Verbal cancellation requests will not be processed.
           Additional cancellation conditions specific to individual tour operators or service providers may apply and will
           be communicated at the time of booking.
         </p>
@@ -675,15 +635,7 @@ export function TermsDocument() {
         <p className={p}>
           EasyFlyNStay shall not be liable for any loss, inconvenience, or damage caused to the user or any third party as
           a result of a booking cancellation undertaken as a fraud prevention measure. Users who believe their account
-          has been compromised or used fraudulently should immediately contact EasyFlyNStay at{" "}
-          <a href="tel:+917090005700" className={link}>
-            +91 70 9000 5700
-          </a>{" "}
-          or{" "}
-          <a href="mailto:support@easyflynstay.com" className={link}>
-            support@easyflynstay.com
-          </a>
-          .
+          has been compromised or used fraudulently should immediately contact EasyFlyNStay through the contact form on our website.
         </p>
       </section>
 
@@ -852,11 +804,7 @@ export function TermsDocument() {
         <p className={p}>
           It is the user&apos;s responsibility to ensure that the contact details registered with EasyFlyNStay are
           accurate and up to date. Users who wish to opt out of promotional communications may do so by using the
-          unsubscribe option in marketing emails or by contacting{" "}
-          <a href="mailto:support@easyflynstay.com" className={link}>
-            support@easyflynstay.com
-          </a>
-          . Please note that transactional and booking-related communications cannot be opted out of, as they form part of
+          unsubscribe option in marketing emails or through the contact form on our website. Please note that transactional and booking-related communications cannot be opted out of, as they form part of
           the essential service delivery process.
         </p>
         <p className={p}>
@@ -1059,17 +1007,8 @@ export function TermsDocument() {
         <div className="mt-4 border border-border bg-muted/30 px-5 py-4 text-[15px] leading-relaxed text-foreground/90">
           <p className="font-semibold text-foreground">Grievance Officer — EasyFlyNStay</p>
           <ul className="mt-3 list-none space-y-2 pl-0">
-            <li>
-              Email:{" "}
-              <a href="mailto:support@easyflynstay.com" className={link}>
-                support@easyflynstay.com
-              </a>
-            </li>
+            <li>Contact: through the contact form on our website</li>
             <li>Subject Line: &ldquo;Grievance — [Nature of Complaint]&rdquo;</li>
-            <li>
-              Address: Ground Floor, Plot No: 128-P2, Near Ginger Hotel, EPIP Zone, Whitefield, Bengaluru, Karnataka
-              560066
-            </li>
           </ul>
         </div>
         <p className={p}>
@@ -1084,7 +1023,7 @@ export function TermsDocument() {
         <h2 className={h2}>25. Contact Information and Customer Support</h2>
         <p className={p}>
           EasyFlyNStay is committed to providing timely, professional, and helpful customer support. For all queries,
-          booking assistance, complaints, feedback, or general inquiries, please contact us through the following channels:
+          booking assistance, complaints, feedback, or general inquiries, please contact us through the contact form on our website:
         </p>
         <div className="mt-4 border border-border bg-muted/30 px-5 py-4 text-[15px] leading-relaxed text-foreground/90">
           <p className="font-semibold text-foreground">EasyFlyNStay Customer Support</p>
@@ -1095,23 +1034,7 @@ export function TermsDocument() {
                 www.easyflynstay.com
               </a>
             </li>
-            <li>
-              Email:{" "}
-              <a href="mailto:support@easyflynstay.com" className={link}>
-                support@easyflynstay.com
-              </a>
-            </li>
-            <li>
-              Phone / WhatsApp Concierge:{" "}
-              <a href="tel:+917090005700" className={link}>
-                +91 70 9000 5700
-              </a>{" "}
-              (Available 24/7, 365 days a year)
-            </li>
-            <li>
-              Address: Ground Floor, Plot No: 128-P2, Near Ginger Hotel, EPIP Zone, Whitefield, Bengaluru, Karnataka
-              560066
-            </li>
+            <li>Contact: through the contact form on our website</li>
           </ul>
         </div>
         <p className={p}>
@@ -1121,12 +1044,7 @@ export function TermsDocument() {
           users.
         </p>
         <p className={p}>
-          For complaints related to data privacy or the handling of your personal information, please specifically
-          address your email to{" "}
-          <a href="mailto:support@easyflynstay.com" className={link}>
-            support@easyflynstay.com
-          </a>{" "}
-          with the subject line &ldquo;Data Privacy Concern.&rdquo;
+          For complaints related to data privacy or the handling of your personal information, please contact us through the contact form on our website with the subject line &ldquo;Data Privacy Concern.&rdquo;
         </p>
       </section>
 
@@ -1137,9 +1055,7 @@ export function TermsDocument() {
             www.easyflynstay.com/terms
           </Link>
         </p>
-        <p className="mt-2">
-          © 2026 EasyFlyNStay. All Rights Reserved. | Bengaluru, Karnataka, India
-        </p>
+        <p className="mt-2">© 2026 EasyFlyNStay. All Rights Reserved.</p>
       </footer>
     </article>
   );

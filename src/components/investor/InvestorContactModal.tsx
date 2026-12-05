@@ -7,14 +7,12 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { AnimatedModal } from "@/components/ui/animated-modal";
-import { INVESTOR_EMAIL } from "@/lib/contact-info";
 import { filterDigitsOnly } from "@/lib/input-filters";
 import { cn } from "@/lib/utils";
 
 const PHONE_DIGIT_MAX = 15;
 
 const SERVICE_ID = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID ?? "";
-/** Template configured in EmailJS to deliver to invest@easyflynstay.com */
 const INVESTOR_TEMPLATE_ID = process.env.NEXT_PUBLIC_EMAILJS_INVESTOR_TEMPLATE_ID ?? "";
 const PUBLIC_KEY = process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY ?? "";
 
@@ -49,9 +47,7 @@ export function InvestorContactModal({ open, onClose }: Props) {
     e.preventDefault();
     if (!SERVICE_ID || !INVESTOR_TEMPLATE_ID || !PUBLIC_KEY) {
       setError(
-        "Investor form is not configured. Add NEXT_PUBLIC_EMAILJS_INVESTOR_TEMPLATE_ID (template sending to " +
-          INVESTOR_EMAIL +
-          "), plus NEXT_PUBLIC_EMAILJS_SERVICE_ID and NEXT_PUBLIC_EMAILJS_PUBLIC_KEY, then redeploy."
+        "Investor form is not configured. Add NEXT_PUBLIC_EMAILJS_INVESTOR_TEMPLATE_ID, NEXT_PUBLIC_EMAILJS_SERVICE_ID, and NEXT_PUBLIC_EMAILJS_PUBLIC_KEY, then redeploy."
       );
       return;
     }
@@ -63,7 +59,7 @@ export function InvestorContactModal({ open, onClose }: Props) {
         INVESTOR_TEMPLATE_ID,
         {
           form_type: "Investor relations",
-          to_label: INVESTOR_EMAIL,
+          to_label: "Investor relations",
           from_name: `${firstName.trim()} ${lastName.trim()}`.trim() || "Investor inquiry",
           from_email: email.trim(),
           phone: phone.trim(),
@@ -84,7 +80,7 @@ export function InvestorContactModal({ open, onClose }: Props) {
       setRole("");
       setMessage("");
     } catch (err) {
-      setError((err as Error).message || "Failed to send. Please try again or email us directly.");
+      setError((err as Error).message || "Failed to send. Please try again.");
     } finally {
       setSending(false);
     }
@@ -104,7 +100,7 @@ export function InvestorContactModal({ open, onClose }: Props) {
             Contact investor relations
           </h2>
           <p className="mt-0.5 text-xs text-muted-foreground">
-            We will respond to {INVESTOR_EMAIL} inquiries as promptly as we can.
+            We will respond to your inquiry as promptly as we can.
           </p>
         </div>
         <button
